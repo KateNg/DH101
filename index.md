@@ -7,10 +7,10 @@ description: "Kate Nguyen's Digital Humanities 101 portfolio, weekly makes, refl
 
 <!-- Hero Section -->
 <div class="hero-banner">
-  <span class="hero-tagline">DH 101 • Spring 2026 • Denison University</span>
-  <h1 class="hero-title">Welcome to My Digital Humanities Portfolio</h1>
+  <span class="hero-tagline">DH 101 • FALL 2026 • Denison University</span>
+  <h1 class="hero-title">DIGITAL HUMANITIES PORTFOLIO</h1>
   <p class="hero-subtitle">
-    Hi, I’m <strong>Kate Nguyen</strong>. This space documents my explorations, critical inquiries, and creative projects at the intersection of the humanities, computation, and artificial intelligence.
+    Hi, I’m <strong>Kate Nguyen</strong>. This space documents my process throughout the course, bringing together all of my weekly Makes, reflections, and my own thoughts on AI 
   </p>
   <div class="hero-actions">
     <a href="{{ '/pages/cv.html' | relative_url }}" class="btn btn-primary">
