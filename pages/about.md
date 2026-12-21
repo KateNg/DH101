@@ -6,7 +6,7 @@ permalink: /pages/about.html
 
 # About Me
 
-Hi! I’m **Kate (Anh) Nguyen**, an undergraduate student at Denison University exploring the field of Digital Humanities in DH 101 (Spring 2026).
+Hi! I’m **Kate (Anh) Nguyen**, an undergraduate student at Denison University exploring the field of Digital Humanities in DH 101 (Fall 2026).
 
 ---
 
@@ -21,6 +21,6 @@ My research and coursework explore the intersection of humanistic inquiry, compu
 
 ## Contact & Connect
 
-- **Email:** [nguyen_k2@denison.edu](mailto:nguyen_k2@denison.edu)
+- **Email:** [nguyen_a8@denison.edu](mailto:nguyen_a8@denison.edu)
 - **GitHub:** [@KateNg](https://github.com/KateNg)
 - **Institution:** Denison University, Granville, OH
