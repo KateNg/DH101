@@ -12,7 +12,7 @@ permalink: /makes/week05.html
 
 ## The Artifact
 
-### The Artifact (Description)
+### The Artifact 
 
 ![Vibing to music](../assets/vibing-to-music.gif)
 

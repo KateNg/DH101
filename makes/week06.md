@@ -7,19 +7,9 @@ permalink: /makes/week06.html
 # Week 6 – Text & Distant Reading
 
 ## The Artifact
-Describe or embed your artifact here.
-Include images, links, or media as appropriate.
 
-## Process Notes
-How did you make this?
-What tools did you use?
-What decisions did you make?
+This Make compares Voyant's distant-reading results with a GPT-generated analysis. The original assignment, including the analyses, comparison, reflection, attribution, and results images, is embedded below.
 
-## Reflection
-Respond to this week’s reflection prompt in 200–300 words.
+<iframe src="../assets/week06-voyant-vs-gpt.pdf" width="100%" height="800" title="Week 6 Make: Voyant vs GPT"></iframe>
 
-## Attribution & AI Use
-- Tools used:
-- AI prompts (summary):
-- What AI generated:
-- What you changed or decided:
+[Open the Week 6 Voyant vs GPT PDF](../assets/week06-voyant-vs-gpt.pdf).

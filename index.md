@@ -2,7 +2,7 @@
 layout: default
 title: "Home"
 permalink: /
-description: "Kate Nguyen's Digital Humanities 101 portfolio, weekly makes, reflections, and Curriculum Vitae."
+description: "Kate Nguyen's Digital Humanities 101 portfolio, weekly makes, and reflections."
 ---
 
 <!-- Hero Section -->
@@ -13,9 +13,6 @@ description: "Kate Nguyen's Digital Humanities 101 portfolio, weekly makes, refl
     Hi, I’m <strong>Kate Nguyen</strong>. This space documents my process throughout the course, bringing together all of my weekly Makes, reflections, and my own thoughts on AI 
   </p>
   <div class="hero-actions">
-    <a href="{{ '/pages/cv.html' | relative_url }}" class="btn btn-primary">
-      📄 View Curriculum Vitae
-    </a>
     <a href="{{ '/pages/about.html' | relative_url }}" class="btn btn-outline">
       👤 About Me
     </a>
@@ -29,21 +26,10 @@ description: "Kate Nguyen's Digital Humanities 101 portfolio, weekly makes, refl
 <section>
   <h2>Portfolio Highlights & Coursework</h2>
   <p class="lead-text">
-    Browse my academic credentials, weekly experimental builds, and critical essays created throughout Digital Humanities 101.
+    Browse my weekly experimental builds and critical essays created throughout Digital Humanities 101.
   </p>
 
   <div class="card-grid">
-    <div class="feature-card">
-      <div class="feature-card-icon">🎓</div>
-      <h3 class="feature-card-title">Curriculum Vitae</h3>
-      <p class="feature-card-desc">
-        A comprehensive overview of my education at Denison University, technical competencies, digital research methods, and leadership experience.
-      </p>
-      <a href="{{ '/pages/cv.html' | relative_url }}" class="feature-card-link">
-        Read CV &rarr;
-      </a>
-    </div>
-
     <div class="feature-card">
       <div class="feature-card-icon">🛠️</div>
       <h3 class="feature-card-title">Weekly Makes</h3>
@@ -84,43 +70,13 @@ description: "Kate Nguyen's Digital Humanities 101 portfolio, weekly makes, refl
 <!-- Ethical & Pedagogical Commitments -->
 <section>
   <h2>Course Policies & Methodologies</h2>
-  <p>
-    Digital humanities research requires transparency and care regarding digital tools, accessibility, and environmental footprints:
-  </p>
+  <h3>How I Use AI</h3>
+  <p>When I use AI in my work, I try to treat it as a tool for brainstorming, formatting, or generating specific visual pieces, not something that replaces my own thinking or writing. For example, in my Make 12 project, I wrote the diary entry myself and only used ChatGPT to generate the visual diary page, and I made sure to clearly attribute both parts. I also rely on tools like this when I get stuck troubleshooting VS Code, Git, or Kumu styling, while still making the final decisions on structure and what I actually want to say. Keeping clear boundaries and being upfront about where AI helped (and where it didn't) matters to me, especially since a lot of my reflections in this course are about how easily people can get too comfortable leaning on AI for everything.</p>
 
-  <div class="card-grid">
-    <div class="feature-card">
-      <div class="feature-card-icon">🤖</div>
-      <h3 class="feature-card-title">How I Use AI</h3>
-      <p class="feature-card-desc">
-        Clear attribution standards, prompt logging, and critical boundaries for generative AI tools in my workflow.
-      </p>
-      <a href="{{ '/pages/how-i-use-ai.html' | relative_url }}" class="feature-card-link">
-        AI Policy &rarr;
-      </a>
-    </div>
+  <h3>Accessibility</h3>
+  <p>I want my projects and this portfolio to be easy to read and navigate for anyone looking at them, regardless of how they access the web. On my AI hardware supply chain map in Kumu, I used both distinct colors and distinct shapes for every stage, like orange circles for raw materials, blue squares for wafers and substrates, purple diamonds for design and equipment, red rounded squares for manufacturing and memory, and green hexagons for end products and AI labs, so the information doesn't depend on color alone. I also paired the visual map with a written alternative text summary describing the 21 nodes and their directional flow for screen-reader users. On this site, I'm sticking to clean Markdown structure, clear headings, and high-contrast layouts so the writing stays readable.</p>
 
-    <div class="feature-card">
-      <div class="feature-card-icon">♿</div>
-      <h3 class="feature-card-title">Accessibility</h3>
-      <p class="feature-card-desc">
-        Commitments to universal design, high-contrast aesthetics, descriptive alternative text, and accessible markup.
-      </p>
-      <a href="{{ '/pages/accessibility.html' | relative_url }}" class="feature-card-link">
-        Accessibility Notes &rarr;
-      </a>
-    </div>
-
-    <div class="feature-card">
-      <div class="feature-card-icon">🌱</div>
-      <h3 class="feature-card-title">Sustainability</h3>
-      <p class="feature-card-desc">
-        Reflections on the computational energy costs of LLMs and practicing minimal computing on the web.
-      </p>
-      <a href="{{ '/pages/sustainability.html' | relative_url }}" class="feature-card-link">
-        Sustainability Notes &rarr;
-      </a>
-    </div>
-  </div>
+  <h3>Sustainability</h3>
+  <p>Working on the AI hardware supply chain map really changed how I think about the physical footprint behind digital tools. Before mapping those 21 nodes, from quartz, copper, and rare earth mines to TSMC, hyperscale data centers, and AI labs, it was easy to treat AI like something weightless sitting in the cloud. Seeing how much extraction, water, energy, and specialized manufacturing goes into a single GPU made me more aware of how resource-heavy modern tech actually is, and how those costs are often pushed onto lower-income regions at the start of the chain. Building this portfolio as a lightweight, static GitHub Pages site using plain Markdown files instead of a heavy, complex web setup is one small way I'm trying to be more mindful about keeping my own corner of the web simple.</p>
 </section>
 

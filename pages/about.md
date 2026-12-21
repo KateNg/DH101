@@ -19,14 +19,6 @@ My research and coursework explore the intersection of humanistic inquiry, compu
 
 ---
 
-## Academic Profile & Curriculum Vitae
-
-For a detailed view of my education, technical proficiencies, coursework, and campus leadership:
-
-👉 **[View My Curriculum Vitae (CV)]({{ '/pages/cv.html' | relative_url }})**
-
----
-
 ## Contact & Connect
 
 - **Email:** [nguyen_k2@denison.edu](mailto:nguyen_k2@denison.edu)
